@@ -35,6 +35,7 @@ from matplotlib.colors import LogNorm
 from scipy.interpolate import griddata
 from scipy.ndimage import zoom
 
+print("Inititalised")
 
 # =========================
 # Configuration
@@ -110,6 +111,7 @@ except serial.SerialException as e:
         f"VSCode serial tools, other Python scripts, etc.\n\nOriginal error:\n{e}"
     )
 
+print("port open")
 
 # =========================
 # Serial frame reader (low-level)
