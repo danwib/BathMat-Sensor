@@ -40,7 +40,7 @@ print("Inititalised")
 # =========================
 # Configuration
 # =========================
-PORT = "/dev/ttyS0"
+PORT = "/dev/ttyUSB0"
 BAUD = 230400
 TIMEOUT_S = 1.0  # Increase (e.g. 3.0) if you slowed ADC / increased scan time.
 
